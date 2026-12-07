@@ -22,7 +22,7 @@ function calc() {
   if (!rows.length) { out.hidden = false; out.innerHTML = '<span class="err">Enter at least one plan price.</span>'; return; }
   const base = rows.find(r => r.months === 1);
   const best = rows.reduce((a, b) => (b.price / b.months < a.price / a.months ? b : a));
-  let html = '<table><tr><th>Plan</th><th>Per month</th><th>Per year</th>' + (base ? '<th>Saving vs monthly</th>' : '') + '</tr>';
+  let html = '<table><tr><th>Plan</th><th>Per month</th><th>Per year</th>' + (base ? '<th>Saving</th>' : '') + '</tr>';
   rows.forEach(r => {
     const pm = r.price / r.months, py = pm * 12;
     const save = base ? (1 - pm / base.price) * 100 : null;
