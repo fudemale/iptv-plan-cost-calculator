@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "IPTV Plan Cost Calculator",
+  "version": "1.0.0",
+  "description": "Compare IPTV plan lengths: see the monthly cost, yearly total and savings of 1, 3, 6 and 12-month plans before you pay.",
+  "permissions": [
+    "storage"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "IPTV Plan Cost Calculator"
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "homepage_url": "https://www.vwatchlive.com/iptv-plans"
+}
