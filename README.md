@@ -9,7 +9,7 @@ Compare IPTV plan lengths before you pay. Enter the price of a 1, 3, 6 or 12-mon
 - Remembers your last prices (stored locally)
 
 ## Install
-- From the Chrome Web Store (link added once published), or
+- **[Install from the Chrome Web Store](https://chromewebstore.google.com/detail/iptv-plan-cost-calculator/emkfbnlhocegdfaoebhpedkndfjfjcmp)**, or
 - Download this repository, open `chrome://extensions`, turn on **Developer mode**, click **Load unpacked** and select this folder.
 
 ## Privacy
